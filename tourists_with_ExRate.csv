@@ -1,4 +1,4 @@
-Date,ProvinceID,Province,CityType,YearInfo,MonthInfo,InternalAmount,InternalIncome,ForeignerInternalAmount,ForeignersinternalIncome,RoomRate,OR,ORTotal,Value,Covid_Period,Total_Tourist,Foreigner_Spend_Per_Head,is_imputed_row,OR_RoomRate_Diff,is_or_mismatch,is_domestic_zero_with_income,is_foreign_zero_with_income,is_spend_outlier
+﻿Date,Province_ID,Province,CityType,Year,Month,Thai_Tourist,Thai_Revenue_MB,Foreign_Tourist,Foreign_Revenue_MB,RoomRate,Occupancy_Rate,Country_Occupancy_Rate,Exchange_Rate_THB_USD,Covid_Period,Total_Tourist,Foreigner_Spend_Per_Head,is_imputed_row,OR_RoomRate_Diff,is_or_mismatch,is_domestic_zero_with_income,is_foreign_zero_with_income,is_spend_outlier
 2015-01,1,กระบี่,เมืองหลัก,2015,1,119297,1770.2,310636,5807.1,76.3,76.26,74.72,32.728,0,429933,18694.23,False,0.04,False,False,False,True
 2015-02,1,กระบี่,เมืองหลัก,2015,2,307278,3724.4,345989,6510.5,80.0,79.99,73.33,32.5595,0,653267,18817.07,False,0.01,False,False,False,True
 2015-03,1,กระบี่,เมืองหลัก,2015,3,251000,2339.2,290747,5392.7,70.7,70.67,70.82,32.6245,0,541747,18547.74,False,0.03,False,False,False,True
@@ -193,7 +193,7 @@ Date,ProvinceID,Province,CityType,YearInfo,MonthInfo,InternalAmount,InternalInco
 2022-05,2,กรุงเทพมหานคร,เมืองหลัก,2022,5,2215993,11120.52,522896,9178.64,39.91,39.91,41.75,34.4195,1,2738889,17553.47,False,0.0,False,False,False,True
 2022-06,2,กรุงเทพมหานคร,เมืองหลัก,2022,6,2252527,11306.83,704356,14249.7,42.22,42.22,42.58,34.9248,1,2956883,20230.82,False,0.0,False,False,False,True
 2022-07,2,กรุงเทพมหานคร,เมืองหลัก,2022,7,2319693,11952.56,1002776,20105.86,49.08,49.08,47.04,36.4075,1,3322469,20050.2,False,0.0,False,False,False,True
-2022-08,2,กรุงเทพมหานคร,เมืองหลัก,2022,8,2407586,12463.24,1004182,20246.114999999998,52.135,52.135,47.95,35.8322,1,3411768,20161.8,True,0.0,False,False,False,True
+2022-08,2,กรุงเทพมหานคร,เมืองหลัก,2022,8,2407586,12463.24,1004182,20246.115,52.135,52.135,47.95,35.8322,1,3411768,20161.8,True,0.0,False,False,False,True
 2022-09,2,กรุงเทพมหานคร,เมืองหลัก,2022,9,2495479,12973.92,1005589,20386.37,55.19,55.19,48.42,37.0662,1,3501068,20273.06,False,0.0,False,False,False,True
 2022-10,2,กรุงเทพมหานคร,เมืองหลัก,2022,10,2449908,12459.39,1229253,25455.73,57.61,57.61,54.6,37.912,0,3679161,20708.29,False,0.0,False,False,False,True
 2022-11,2,กรุงเทพมหานคร,เมืองหลัก,2022,11,2336076,12029.99,1627034,34305.1,66.75,66.75,63.32,36.4145,0,3963110,21084.44,False,0.0,False,False,False,True
@@ -3386,7 +3386,7 @@ Date,ProvinceID,Province,CityType,YearInfo,MonthInfo,InternalAmount,InternalInco
 2022-05,33,พระนครศรีอยุธยา,เมืองหลัก,2022,5,624230,950.38,6530,15.59,51.19,51.19,41.75,34.4195,1,630760,2387.44,False,0.0,False,False,False,False
 2022-06,33,พระนครศรีอยุธยา,เมืองหลัก,2022,6,638737,965.75,6513,15.42,53.24,53.24,42.58,34.9248,1,645250,2367.57,False,0.0,False,False,False,False
 2022-07,33,พระนครศรีอยุธยา,เมืองหลัก,2022,7,659004,990.63,16692,39.11,57.45,57.45,47.04,36.4075,1,675696,2343.04,False,0.0,False,False,False,False
-2022-08,33,พระนครศรีอยุธยา,เมืองหลัก,2022,8,649019,976.5550000000001,22476,53.065,51.975,51.975,47.95,35.8322,1,671495,2360.96,True,0.0,False,False,False,False
+2022-08,33,พระนครศรีอยุธยา,เมืองหลัก,2022,8,649019,976.555,22476,53.065,51.975,51.975,47.95,35.8322,1,671495,2360.96,True,0.0,False,False,False,False
 2022-09,33,พระนครศรีอยุธยา,เมืองหลัก,2022,9,639034,962.48,28259,67.02,46.5,46.5,48.42,37.0662,1,667293,2371.63,False,0.0,False,False,False,False
 2022-10,33,พระนครศรีอยุธยา,เมืองหลัก,2022,10,614477,908.25,26454,62.17,44.36,44.36,54.6,37.912,0,640931,2350.12,False,0.0,False,False,False,False
 2022-11,33,พระนครศรีอยุธยา,เมืองหลัก,2022,11,726915,1082.68,77187,156.08,60.18,60.18,63.32,36.4145,0,804102,2022.1,False,0.0,False,False,False,False
